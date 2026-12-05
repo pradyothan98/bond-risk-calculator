@@ -1,0 +1,13 @@
+{
+  "price": 99.99999999999999,
+  "macaulay_years": 4.58111835318354,
+  "modified_duration": 4.491292503121118,
+  "convexity_years_squared": 23.498865382733534,
+  "dv01_exact_bump": 0.04491292730033791,
+  "dv01_derivative": 0.04491292503121117,
+  "shift_bp": 100,
+  "exact_shifted_price": 95.6239680345146,
+  "duration_estimated_price": 95.50870749687887,
+  "duration_convexity_estimated_price": 95.62620182379254,
+  "exact_pnl": -4.376031965485382
+}
